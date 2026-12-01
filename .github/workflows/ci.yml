@@ -355,7 +355,7 @@ jobs:
     # Pinned to the toolkit version composer.lock installs; bump the pins
     # here and in package.yml with the composer package. The installer and
     # updater come from the tag's vendor/ either way.
-    uses: johneady/installer-toolkit/.github/workflows/release.yml@v2.10.0
+    uses: johneady/installer-toolkit/.github/workflows/release.yml@v2.11.1
     with:
       # Self-hosted jobs queue behind the host job lock, and that wait counts
       # toward the timeouts.
