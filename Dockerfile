@@ -67,7 +67,7 @@
 # ecosystem -- which reads FROM lines only -- tracks and bumps it.
 # It used to be `COPY --from=composer:2`: a floating tag that put whichever
 # 2.x was current on build day into the image, with no PR and no diff.
-FROM composer:2.11.0@sha256:278dfc7bd35169965d03f87194816f43bf4e6b6ea61707c2114e52ad12fe24ce AS composer
+FROM composer:2.11.3@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
 
 # --- Stage 0: shared PHP base ----------------------------------------------
 # Both the vendor stage and the runtime stage derive from here, so the shared
@@ -80,7 +80,7 @@ FROM composer:2.11.0@sha256:278dfc7bd35169965d03f87194816f43bf4e6b6ea61707c2114e
 # adds pdo_mysql, gd and redis on top for reasons documented in that stage.
 #
 # php:8.5-fpm-alpine @ PHP 8.5.12
-FROM php:8.5-fpm-alpine@sha256:951fb5b1780219b81d5daffa4cebef8e0077c537f3893d9790a5dfcd66ca334d AS php-base
+FROM php:8.5-fpm-alpine@sha256:51414d5291758fe27f58a64c7e8a078465d32cc7dcef7bda803f5b36019802e0 AS php-base
 
 # .build-deps is the whole reason this image is small: $PHPIZE_DEPS (the base's
 # own name for autoconf/gcc/g++/make/pkgconf/re2c) plus the -dev headers go in
