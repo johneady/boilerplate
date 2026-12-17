@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.1](https://github.com/johneady/boilerplate/compare/v1.1.0...v1.1.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump nesbot/carbon from 3.15.1 to 3.15.2 ([56ec9a6](https://github.com/johneady/boilerplate/commit/56ec9a6adec81be2685f8aa42e3214a81f1393c0))
+* **deps:** bump nesbot/carbon from 3.15.1 to 3.15.2 ([98c70d3](https://github.com/johneady/boilerplate/commit/98c70d30fb29c89bb4af1cc86f1a858dc20c5070))
+* **deps:** bump the composer group with 10 updates ([9c6deed](https://github.com/johneady/boilerplate/commit/9c6deedc44e04a0fd5821f0c63f25720990df110))
+* **deps:** bump the composer group with 10 updates ([96454d3](https://github.com/johneady/boilerplate/commit/96454d3941de082dcdcb7dba863a4ff175eca09e))
+* **deps:** bump the docker group with 2 updates ([75e19da](https://github.com/johneady/boilerplate/commit/75e19da525ce3c571f057292ed2bd3f5ff469d18))
+* **deps:** bump the docker group with 2 updates ([3710eab](https://github.com/johneady/boilerplate/commit/3710eab269c81b11f889f82a0c4425160961e85b))
+* **deps:** bump ws from 8.21.3 to 8.23.2 ([2186613](https://github.com/johneady/boilerplate/commit/218661335c5e4f00e7a8da7de0d9bacb88e0f693))
+* **deps:** bump ws from 8.21.3 to 8.23.2 ([6bc9b13](https://github.com/johneady/boilerplate/commit/6bc9b13b3f252c414f2f5059d3d0b5c72fcf99b9))
+
 ## [1.1.0](https://github.com/johneady/boilerplate/compare/v1.0.2...v1.1.0) (2026-11-20)
 
 
