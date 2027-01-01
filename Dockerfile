@@ -67,7 +67,7 @@
 # ecosystem -- which reads FROM lines only -- tracks and bumps it.
 # It used to be `COPY --from=composer:2`: a floating tag that put whichever
 # 2.x was current on build day into the image, with no PR and no diff.
-FROM composer:2.11.3@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
+FROM composer:2.11.4@sha256:e9b7acaf51666397cca0df2e570b7e1bf01a3bb8154737244025b6e215baaa0e AS composer
 
 # --- Stage 0: shared PHP base ----------------------------------------------
 # Both the vendor stage and the runtime stage derive from here, so the shared
@@ -80,7 +80,7 @@ FROM composer:2.11.3@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf776
 # adds pdo_mysql, gd and redis on top for reasons documented in that stage.
 #
 # php:8.5-fpm-alpine @ PHP 8.5.12
-FROM php:8.5-fpm-alpine@sha256:51414d5291758fe27f58a64c7e8a078465d32cc7dcef7bda803f5b36019802e0 AS php-base
+FROM php:8.5-fpm-alpine@sha256:5773ad51c021843cfb14c27c52b65ac090eb246ff49e46431379dee1b4cefe9c AS php-base
 
 # .build-deps is the whole reason this image is small: $PHPIZE_DEPS (the base's
 # own name for autoconf/gcc/g++/make/pkgconf/re2c) plus the -dev headers go in
@@ -131,7 +131,7 @@ RUN --mount=type=cache,target=/tmp/composer-cache \
 # dependabot ignore for why the major does not move automatically. musl is safe
 # here: every native optional dep in package-lock.json ships a -musl build, and
 # the emitted assets are md5-identical to the Debian build.
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS assets
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS assets
 
 WORKDIR /app
 
